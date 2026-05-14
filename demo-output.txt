@@ -1,0 +1,9 @@
+GeoParkFinder Java Proof
+Registration passed: true
+Login passed: true
+Recommended parking zones near user:
+- 28 May Parking | distance: 0.29 km | available: 110 | score: 0.802 | travel: 0.6 min
+- Nizami Parking Area | distance: 3.56 km | available: 70 | score: 0.711 | travel: 7.1 min
+- BHOS Main Parking | distance: 3.87 km | available: 50 | score: 0.446 | travel: 7.7 min
+- Old City Parking | distance: 1.58 km | available: 5 | score: 0.299 | travel: 3.2 min
+- City Center Parking | distance: 1.44 km | available: 5 | score: 0.290 | travel: 2.9 min

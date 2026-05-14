@@ -1,0 +1,12 @@
+[PASS] authentication register/login
+[PASS] weak password rejection
+[PASS] haversine distance calculation
+[PASS] nearby parking search
+[PASS] parking recommendation ranking
+[PASS] occupancy update
+[PASS] invalid occupancy validation
+[PASS] route travel-time estimation
+
+GeoParkFinder Java Proof Test Result
+Passed: 8
+Failed: 0
